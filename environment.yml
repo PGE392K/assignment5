@@ -1,4 +1,4 @@
-name: assignment11
+name: assignment5
 channels:
   - conda-forge
 dependencies:
